@@ -67,5 +67,6 @@ Using linear interpolation (numpy.interp), the distance is mapped to a brightnes
 The screen-brightness-control library sets the brightness level accordingly.
 
 A live OpenCV window displays your hand, connection lines, and current brightness percentage.  
-will update this repo soon 
-stay tuned
+
+THANK YOU <3
+NEW UPDATE SOON 💫
